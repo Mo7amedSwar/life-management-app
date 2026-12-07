@@ -4,7 +4,7 @@ import roadmapTasks from '../data/roadmap.json'
 
 const today = () => new Date().toISOString().split('T')[0]
 const API_ENABLED = Boolean(import.meta.env.VITE_API_URL) || import.meta.env.DEV
-const ROADMAP_VERSION = 'ai-platform-roadmap-2026-1'
+const ROADMAP_VERSION = 'ai-platform-roadmap-2026-2'
 const getSeedTasks = () => roadmapTasks.map((task, index) => ({
   ...task,
   id: index + 1,
